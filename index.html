@@ -99,7 +99,6 @@
       text-decoration: none;
       font-weight: 750;
       font-size: 16px;
-      box-shadow: 0 10px 26px rgba(242,107,33,.2);
     }
     .hint {
       margin: 20px 0 0;
@@ -126,9 +125,15 @@
       <h1>STANJAK <span style="color:#ff8a45">2027</span></h1>
       <p class="subtitle">Portal pengurusan sekolah<br>Akses pantas untuk warga sekolah</p>
       <div class="rule"></div>
-      <a class="button" href="https://script.google.com/a/macros/moe-dl.edu.my/s/AKfycbxyiP45N_KvrjQPp-BABkD1ci6ZycmKJ_yuV9LTfhVj87e9tV-paiQYuZQn6ldpwWpMog/exec" rel="noopener">
+
+      <!-- Guna location.replace supaya halaman GitHub splash tidak kekal
+           sebagai satu langkah sejarah sebelum portal Apps Script. -->
+      <a class="button"
+         href="https://script.google.com/a/macros/moe-dl.edu.my/s/AKfycbxyiP45N_KvrjQPp-BABkD1ci6ZycmKJ_yuV9LTfhVj87e9tV-paiQYuZQn6ldpwWpMog/exec"
+         onclick="window.location.replace(this.href); return false;">
         Buka Portal STANJAK <span aria-hidden="true">↗</span>
       </a>
+
       <p class="hint">Tambah halaman ini ke Home Screen untuk akses pantas. Tekan butang di atas untuk membuka portal.</p>
     </section>
     <p class="footer">STANJAK 2027 · PORTAL SEKOLAH</p>
